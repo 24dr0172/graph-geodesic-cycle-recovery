@@ -232,6 +232,18 @@ def coast(out):
         require(sum(s[field] for s in study["by_size"].values()) == pooled[field], field)
     require(abs(100 * pooled["improved"] / pooled["closure_recovers"]
                 - pooled["improved_pct"]) < 1e-7, "Coastline percentage")
+    polygon = pooled["polygon_advantage_pct_reference_diameter"]
+    require(pooled["graphs_through_closure"] == 16208 and
+            pooled["polygon_wins"] == len(eligible) == 3181 and
+            pooled["simple_polygon_wins"] == pooled["simple_eligible"] ==
+            eligible.sample_poly_simple.sum() == 2483, "Polygon comparator")
+    require(polygon["min"] > 100 * REL and
+            polygon["min"] <= polygon["q1"] <= polygon["median"] <= polygon["q3"],
+            "Fixed-target gap order or tolerance")
+    out.update(CoastPolyWins=num(pooled["polygon_wins"]),
+               CoastPolyMedian=pct(polygon["median"], 2),
+               CoastPolyLower=pct(polygon["q1"], 2),
+               CoastPolyUpper=pct(polygon["q3"], 2))
     gains = pooled["gain_pct_reference_diameter"]
     out.update(CoastBetter=num(pooled["improved"]), CoastKRec=num(pooled["closure_recovers"]),
                CoastKGainPct=pct(pooled["improved_pct"]), CoastKGainMed=pct(gains["median"], 2),

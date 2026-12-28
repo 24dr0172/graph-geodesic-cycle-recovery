@@ -1,4 +1,4 @@
-"""Compare choosing K with optimising subject to recovery through K.
+"""Compare closure, the best recovering graph and the ordered polygon at a fixed coastline target.
 
 Use Python 3 with the release dependencies. Run this script with no arguments
 to verify the saved JSON or with --write to regenerate it. The calculation
@@ -22,7 +22,7 @@ RESULTS = ROOT / "experiments_phaseB" / "results"
 DEFAULT = RESULTS / "coast_gains.json"
 sys.path[:0] = [str(ROOT / folder) for folder in ("experiments_phaseB", "src", ".deps")]
 from phaseB_coastlines import sample_island
-from p2core import REL_TOL, chords, closure_index, knn_order, orknn_metric, recovers
+from p2core import REL_TOL, chords, closure_index, knn_order, orknn_metric, recovers, polygon_metric
 
 
 def eligible_rows():
@@ -33,16 +33,23 @@ def eligible_rows():
                     int(row["island_id"]), int(row["n"]), int(row["seed"]),
                     int(row["kclose"]), int(row["n_connected"]),
                     bool(int(row["K_recovers_coast"])), float(row["coast_full_EM_d"]),
+                    bool(int(row["sample_poly_simple"])),
                 )
 
 
 def evaluate(row):
-    island, n, seed, old_k, connected, old_survival, old_price = row
+    island, n, seed, old_k, connected, old_survival, old_price, simple = row
     _, points, t, length, _ = sample_island((island, n, seed))
     d = np.abs(t[:, None] - t[None, :])
     reference = np.minimum(d, length - d)
     diameter = float(reference.max())
     chord = chords(points)
+    # The polygon is now a candidate. Keep both the target and the entry
+    # tolerance at the full coastline values, even for self-crossing drawings.
+    polygon = polygon_metric(chord)
+    if not recovers(polygon, REL_TOL * diameter):
+        raise ValueError(("Polygon fails at coastline tolerance", row))
+    polygon_loss = float(np.abs(polygon - reference).max())
     order = knn_order(chord)
     closure = closure_index(order)
     if closure != old_k:
@@ -74,18 +81,30 @@ def evaluate(row):
             gain = (closure_loss - loss) / diameter if closure_ok else None
             if (not closure_ok or gain > REL_TOL) and k >= closure:
                 raise ValueError(("Expected smaller recovering count", row, k))
-            return n, island, gain
+            gap = (loss - polygon_loss) / diameter
+            return n, island, gain, len(candidates), simple, gap
     raise ValueError(("No feasible graph through closure", row))
 
 
 def summary(data):
     # Fractions use draws where K recovers as denominator. Quantiles use
     # improving draws only. Round percentages well beyond displayed precision.
-    good = [(i, gain) for _, i, gain in data if gain is not None]
+    good = [(i, gain) for _, i, gain, *_ in data if gain is not None]
+    gap = np.array([row[-1] for row in data])
+    simple = np.array([row[-2] for row in data])
+    pct = np.percentile(gap, [0, 25, 50, 75]) * 100
     gains = [gain for _, gain in good if gain > REL_TOL]
     q1, med, q3 = np.percentile(gains, [25, 50, 75]) * 100
     return dict(
         eligible=len(data),
+        graphs_through_closure=sum(row[3] for row in data),
+        polygon_wins=int((gap > REL_TOL).sum()),
+        simple_eligible=int(simple.sum()),
+        simple_polygon_wins=int((gap[simple] > REL_TOL).sum()),
+        polygon_advantage_pct_reference_diameter={
+            name: round(float(value), 8)
+            for name, value in zip(("min", "q1", "median", "q3"), pct)
+        },
         closure_recovers=len(good),
         closure_fails=len(data) - len(good),
         improved=len(gains),
@@ -117,6 +136,9 @@ def main():
     by_size = {str(n): summary([row for row in data if row[0] == n])
                for n in sorted({row[0] for row in data})}
     result = dict(relative_tolerance=REL_TOL, by_size=by_size, pooled=summary(data))
+    if not (result["pooled"]["polygon_wins"] == len(rows) == 3181
+            and result["pooled"]["simple_polygon_wins"] == 2483):
+        raise ValueError("Unexpected fixed-target polygon comparison")
     if args.write:
         args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
     elif result != json.loads(args.output.read_text()):

@@ -19,5 +19,6 @@ python3 checks/check_timed_searches.py
 python3 checks/check_complete_graph.py --workers "${WORKERS:-4}"
 python3 checks/check_coast_gains.py --workers "${WORKERS:-4}"
 python3 checks/check_simple_coasts.py --workers "${WORKERS:-4}"
+python3 checks/check_paired_targets.py --workers "${WORKERS:-4}"
 python3 checks/focus_numbers.py
 echo "All standalone article checks passed."

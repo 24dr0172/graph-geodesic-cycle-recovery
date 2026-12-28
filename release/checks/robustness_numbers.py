@@ -54,6 +54,47 @@ def candidates(draws, records):
     return g
 
 
+def circle_mechanism(rows, circles, life):
+    # Identify the failures from the truncated search before inspecting K.
+    df = rows.merge(circles[KEY+['Lstar']], on=KEY, validate='many_to_one')
+    df = df.merge(life[KEY+['k','lC','recovers']], on=KEY+['k'], how='left',
+                  validate='one_to_one', suffixes=('', '_life'))
+    require(df.recovers.eq(df.recovers_life).all() and np.isfinite(df.lC).all(), 'Circle alignment')
+    require(df.loc[df.k==df.kclose,'ok'].all(), 'Closure does not recover on a valid circle')
+    failed = 0
+    for key, group in df.groupby(KEY):
+        K = group.kclose.iloc[0]
+        tol = REL*group.diam_ref.iloc[0]
+        length = group.Lstar.iloc[0]
+        cut = group[group.k <= K]
+        near = cut[cut.ED_orig <= cut.ED_orig.min()+tol]
+        if near.ok.any():
+            continue
+        failed += 1
+        at_k = cut[cut.k==K].iloc[0]
+        require(at_k.lC > length+tol and at_k.ED_orig > length/2+tol, (key, 'closure'))
+        full = group[group.ED_orig <= group.ED_orig.min()+tol]
+        require((full.ok & (full.k>K)).any() and
+                ((~full.ok) & (full.k<K) & full.k.isin(near.k)).any(), (key, 'tie'))
+        require(((full.ED_orig-length/2).abs() <= tol).all() and
+                (full.maxpers_orig <= length+2*tol).all(), (key, 'deletion cost'))
+    require(failed==30, 'Unexpected count of truncated failures')
+
+
+def score_slack(draws, records):
+    # Vary only the near-minimum tolerance. Hold survival and diagrams fixed.
+    g = candidates(draws[draws.R_size>0], records).sort_values(KEY+['k'])
+    for col in ['EM_orig','ED_orig']:
+        minimum = g.groupby(KEY)[col].transform('min')
+        baseline = None
+        for slack in [0, 1e-12, REL, 1e-6]:
+            near = g[g[col] <= minimum + slack*g.diam_ref]
+            outcomes = near.groupby(KEY).ok.agg(['all','any','first','last'])
+            if baseline is None:
+                baseline = outcomes
+            require(len(outcomes)==1875 and baseline.equals(outcomes), (col, slack, 'tie sensitivity'))
+
+
 def synthetic(out):
     clouds = read('results/e5/clouds_with_kclose.csv')
     graphs = read('results/e5/k_records.csv')
@@ -63,6 +104,8 @@ def synthetic(out):
     through = classify(g[g.k <= g.kclose], 'ED_orig')
     require(full == (717, 38, 0) and through == (717, 8, 30), 'Circle outcomes')
     require(len(circles) == sum(full) == sum(through) == 755, 'Circle denominators')
+    life = read('results/e11/k_lifetimes.csv')
+    circle_mechanism(g, circles, life)
     out.update(CircleMixed=num(full[1]), CircleThroughFail=num(through[2]))
 
     dense = read('results/e13/clouds.csv')
@@ -79,7 +122,7 @@ def synthetic(out):
     print(f'Dense: {len(g)} graphs. Full EM {em}, ED {ed}. Circles: ED {full}, through K {through}.')
 
     retained = clouds.query('a > 0 and ref_recovers == 1 and Lstar_rel >= .10')
-    life = read('results/e11/k_lifetimes.csv')
+    score_slack(retained, graphs)
     keys = KEY + ['k']
     joined = graphs.merge(life[keys+['lC', 'diam', 'recovers']], on=keys,
                           validate='one_to_one', suffixes=('', '_life'))

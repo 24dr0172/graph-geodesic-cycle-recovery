@@ -155,35 +155,52 @@ def synthetic(out):
 
 
 def coasts(out):
-    df = pd.read_csv(STUDIES/'phaseB_coastlines_samples.csv')
-    rv = pd.read_csv(STUDIES/'complete_coastlines.csv')
-    assert (rv.largest_k==rv.n-1).all()
-    keys=['island_id','n','seed']
-    df=df.merge(rv[keys+['largest_recovers']],on=keys,validate='1:1')
-    assert len(df)==4350
+    df = pd.read_csv(STUDIES/'phaseB_coastlines_samples.csv', float_precision='round_trip')
+    assert len(df)==4350 and not df.duplicated(['island_id','n','seed']).any()
+    valid = df[df.ref_rec_coast.eq(1)]
+    eligible = valid[valid.coast_full_hasR.eq(1)]
+    assert len(valid)==4339 and len(eligible)==3181
+    assert eligible.ref_rec_poly.eq(1).all() and eligible.poly_full_hasR.eq(1).all()
     summary = json.loads((STUDIES/'phaseB_coastlines_summary.json').read_text())['by_n']
-    A,B,omit=[],[],[]
-    for n,dd in df.groupby('n'):
-        name={20:'Twenty',40:'Forty',80:'Eighty'}[n]
-        v=dd.query('ref_rec_coast==1')
+    outcomes, by_size = [], []
+    for tag, target in [('coast','Coastline'),('poly','Polygon')]:
+        for code in ['M','D']:
+            pref = tag + '_full_E' + code
+            label = eligible[pref+'_oc']
+            sm, lg = (eligible[pref+suffix] for suffix in ('_sm','_lg'))
+            assert sm.isin([0,1]).all() and lg.isin([0,1]).all()
+            assert (sm[label=='success'].eq(0) & lg[label=='success'].eq(0)).all()
+            assert (sm[label=='failure'].eq(1) & lg[label=='failure'].eq(1)).all()
+            # Recovery prices use diameter for metric error and lifetime for
+            # diagram error. Restore original units before comparing with s.
+            diameter = eligible['diam_'+tag]
+            scale = diameter if code=='M' else eligible['lstar_'+tag]
+            price = eligible[pref+'_d']*scale
+            assert np.isfinite(price).all() and (price>=0).all()
+            assert (price > 1e-9*diameter).equals(label=='failure')
+            counts = [label.eq(name).sum() for name in ['success','tie','failure']]
+            assert sum(counts)==len(eligible)
+            outcomes.append(row(target,'$E_'+code+'$',*map(count,counts),count(sm.sum()),count(lg.sum())))
+    changed = eligible[eligible.poly_full_ED_oc.eq('failure')]
+    assert eligible.coast_full_ED_oc.ne('failure').all()
+    assert changed.coast_full_ED_oc.eq('tie').all()
+    assert changed.groupby('n').size().to_dict()=={20:8,40:5,80:2}
+    out['CoastDiagramNew'] = len(changed)
+    out['CoastDiagramIslands'] = changed.island_id.nunique()
+    for n,v in valid.groupby('n'):
         e=v.query('coast_full_hasR==1')
         assert (v.coast_full_hasR==v.poly_full_hasR).all()
-        out['CoastFallback'+name]=v.kA_fallback.sum()
         coast=e.coast_full_EM_oc=='failure'
         poly=e.poly_full_EM_oc=='failure'
         delta=coast.astype(int)-poly.astype(int)
-        pp=[100*delta[e.island_id!=j].mean() for j in dd.island_id.unique()]
-        omit.append(f'{min(pp):.2f}--{max(pp):.2f}')
         pair=summary[str(n)]['paired_identical_both_R']
         assert [len(e),coast.sum(),poly.sum()]==[pair[k] for k in ('N_paired','EM_fail_coast','EM_fail_poly')]
-        ties=pct(v.coast_full_ED_all_tied.mean())+' / '+pct(v.poly_full_ED_all_tied.mean())
-        price=f'{100*e.loc[coast,"coast_full_EM_d"].median():.2f}'
-        B.append(row(n,pct(coast.mean())+' / '+pct(poly.mean()),interval(delta.mean(),pair['EM_fail_diff_ci']),
-                     ties,price,(e.coast_geK_hasR==0).sum()))
-        A.append(row(n,count(len(v)),count(len(e)),*(pct(g[k].mean()) for g in [e,v]
-                      for k in ['K_recovers_coast','kA_recovers_coast','largest_recovers'])))
-    out.update(CoastRecoveryPanel='\n'.join(A),CoastComparisonPanel='\n'.join(B),
-               CoastOmitRanges=', '.join(omit[:2])+' and '+omit[2])
+        assert (e.coast_geK_hasR==e.K_recovers_coast).all()
+        by_size.append(row(n,count(len(v)),count(len(e)),pct(coast.mean()),pct(poly.mean()),
+                           interval(delta.mean(),pair['EM_fail_diff_ci']),
+                           count(e.K_recovers_coast.eq(0).sum())))
+    out['CoastScorePanel']='\n'.join(outcomes)
+    out['CoastSizePanel']='\n'.join(by_size)
 
 
 def main():

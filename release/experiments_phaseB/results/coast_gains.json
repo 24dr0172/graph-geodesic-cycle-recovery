@@ -3,6 +3,16 @@
   "by_size": {
     "20": {
       "eligible": 748,
+      "graphs_through_closure": 2524,
+      "polygon_wins": 748,
+      "simple_eligible": 651,
+      "simple_polygon_wins": 651,
+      "polygon_advantage_pct_reference_diameter": {
+        "min": 0.31802364,
+        "q1": 9.27620787,
+        "median": 18.08756887,
+        "q3": 26.89086068
+      },
       "closure_recovers": 691,
       "closure_fails": 57,
       "improved": 185,
@@ -16,6 +26,16 @@
     },
     "40": {
       "eligible": 1080,
+      "graphs_through_closure": 5162,
+      "polygon_wins": 1080,
+      "simple_eligible": 906,
+      "simple_polygon_wins": 906,
+      "polygon_advantage_pct_reference_diameter": {
+        "min": 2.05564095,
+        "q1": 14.5158377,
+        "median": 26.15454714,
+        "q3": 35.47264366
+      },
       "closure_recovers": 1033,
       "closure_fails": 47,
       "improved": 423,
@@ -29,6 +49,16 @@
     },
     "80": {
       "eligible": 1353,
+      "graphs_through_closure": 8522,
+      "polygon_wins": 1353,
+      "simple_eligible": 926,
+      "simple_polygon_wins": 926,
+      "polygon_advantage_pct_reference_diameter": {
+        "min": 3.01466608,
+        "q1": 20.85557638,
+        "median": 33.21746084,
+        "q3": 44.57404146
+      },
       "closure_recovers": 1318,
       "closure_fails": 35,
       "improved": 756,
@@ -43,6 +73,16 @@
   },
   "pooled": {
     "eligible": 3181,
+    "graphs_through_closure": 16208,
+    "polygon_wins": 3181,
+    "simple_eligible": 2483,
+    "simple_polygon_wins": 2483,
+    "polygon_advantage_pct_reference_diameter": {
+      "min": 0.31802364,
+      "q1": 15.40876328,
+      "median": 26.18587479,
+      "q3": 37.64338522
+    },
     "closure_recovers": 3042,
     "closure_fails": 139,
     "improved": 1364,

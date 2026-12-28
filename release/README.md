@@ -14,8 +14,9 @@ The six LaTeX fragments in `../main-paper/` contain values used in the article. 
 | Finite tables | `checks/check_tables.py` checks displayed rounding independently of the strict certificates |
 | Synthetic selection | `experiments_phaseB/test_phaseB_protocol.py` and `checks/manuscript_numbers.py` |
 | Endpoint and bottleneck corollaries | `checks/check_recovery_corollaries.py` and `checks/selection_numbers.py` |
-| Reference cutoff, deletion and restricted selection | `checks/focus_numbers.py` and `checks/check_coast_gains.py` |
-| Dense samples, circles, relative thresholds and paired simple polygons | `checks/robustness_numbers.py` and `checks/check_simple_coasts.py` |
+| Reference cutoff, deletion, constrained search and the fixed-target polygon comparison | `checks/focus_numbers.py` and `checks/check_coast_gains.py` |
+| Matched coastline outcomes and changes in the bottleneck ties | `checks/manuscript_numbers.py` and `checks/check_paired_targets.py` |
+| Dense samples, circle exceptions, score tolerance, relative thresholds and simple polygons | `checks/robustness_numbers.py` and `checks/check_simple_coasts.py` |
 | Costs and constrained optima | `experiments_phaseB/phaseB_search_reduction.py --check`, `checks/practical_numbers.py` and `checks/check_timed_searches.py` |
 
 The independent decimal check is a diagnostic. Exact certifications use the interval and radical routines. The full numerical protocol, tolerance conventions and denominators are in [checks/PRACTICAL.md](checks/PRACTICAL.md).

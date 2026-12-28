@@ -2,7 +2,9 @@
 
 When does choosing a neighbour count by metric error or persistence-diagram error preserve the cycle through consecutive samples of a closed curve?
 
-This repository contains the research code, finite certificates, study records and numerical table inputs for the article. The [v1.0.0 source archive](https://github.com/24dr0172/graph-geodesic-cycle-recovery/archive/refs/tags/v1.0.0.zip) includes all datasets used by the checks. Extract the archive and open a terminal in its top-level directory.
+This repository contains the research code, finite certificates, study records and numerical table inputs for the article. The [v1.1.0 source archive](https://github.com/24dr0172/graph-geodesic-cycle-recovery/archive/refs/tags/v1.1.0.zip) includes all datasets used by the checks. Extract the archive and open a terminal in its top-level directory.
+
+Version 1.1.0 adds a comparison of the two scores on the same coastline draws, a separate polygon baseline with the coastline target held fixed, and checks of the circle exceptions and tie rules. The study samples and measured runtimes are unchanged.
 
 ## Verify the results
 
