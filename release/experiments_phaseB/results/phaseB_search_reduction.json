@@ -1,0 +1,52 @@
+{
+  "pinched": {
+    "draws": 2184,
+    "eligible": 1875,
+    "full": 79708,
+    "restricted": 5946,
+    "median_full": 35.0,
+    "median_restricted": 2.0,
+    "fraction_saved": 0.9254027199277363,
+    "identical_constrained_minimum_and_smallest_k": 1875
+  },
+  "coastline": {
+    "draws": 4339,
+    "eligible": 3181,
+    "full": 184589,
+    "restricted": 25624,
+    "median_full": 36.0,
+    "median_restricted": 5.0,
+    "fraction_saved": 0.8611834941410377,
+    "max_abs_normalised_price_difference": 1.0408340855860843e-16
+  },
+  "references": {
+    "planned": 4350,
+    "valid_coastline": 4339,
+    "valid_polygon": 4346,
+    "valid_both": 4337,
+    "exceptions": [
+      {
+        "island_id": 4,
+        "island": "Honshu",
+        "n": 20,
+        "seed": 32,
+        "sample_poly_simple": 1,
+        "lstar_coast": 16.56808104483207,
+        "lstar_poly": 0.0,
+        "coast_full_hasR": 0,
+        "poly_full_hasR": 0
+      },
+      {
+        "island_id": 26,
+        "island": "Vancouver Island",
+        "n": 20,
+        "seed": 20,
+        "sample_poly_simple": 0,
+        "lstar_coast": 23.570441509833927,
+        "lstar_poly": 0.0,
+        "coast_full_hasR": 0,
+        "poly_full_hasR": 0
+      }
+    ]
+  }
+}

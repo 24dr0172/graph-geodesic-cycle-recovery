@@ -1,0 +1,312 @@
+{
+ "strict_metric": {
+  "count": 154,
+  "min_ratio": 1.446222984804518,
+  "median_ratio": 1.9491053951795247,
+  "max_ratio": 7.563933091977882,
+  "once_around_near_minimiser": 50,
+  "by_n": {
+   "10": 14,
+   "20": 76,
+   "40": 41,
+   "80": 23
+  }
+ },
+ "diagram_beyond_closure": {
+  "eligible_pairs": {
+   "circle": 23312,
+   "pinched": 1934
+  },
+  "violations": 0,
+  "arc_supported_post_closure": {
+   "circle": {
+    "supported": 25979,
+    "graphs": 25979,
+    "share": 1.0
+   },
+   "pinched": {
+    "supported": 2670,
+    "graphs": 75946,
+    "share": 0.035156558607431596
+   }
+  },
+  "arc_supported_with_two_or_more_bars": 0,
+  "strict_post_closure_ED_failures": [
+   {
+    "n": 20,
+    "seed": 55,
+    "a": 0.8,
+    "K": 6,
+    "argmin": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 20,
+    "seed": 55,
+    "a": 0.9,
+    "K": 6,
+    "argmin": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 20,
+    "seed": 115,
+    "a": 0.8,
+    "K": 4,
+    "argmin": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 20,
+    "seed": 138,
+    "a": 0.6,
+    "K": 5,
+    "argmin": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": false
+   },
+   {
+    "n": 20,
+    "seed": 138,
+    "a": 0.8,
+    "K": 7,
+    "argmin": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 20,
+    "seed": 138,
+    "a": 0.9,
+    "K": 7,
+    "argmin": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 10,
+    "seed": 135,
+    "a": 0.6,
+    "K": 3,
+    "argmin": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 10,
+    "seed": 148,
+    "a": 0.6,
+    "K": 3,
+    "argmin": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   },
+   {
+    "n": 10,
+    "seed": 148,
+    "a": 0.8,
+    "K": 4,
+    "argmin": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "K_supported": false,
+    "argmin_supported": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "lK_le_lstar": true
+   }
+  ],
+  "failures_with_unsupported_graph": 9
+ }
+}

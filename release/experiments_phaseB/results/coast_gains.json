@@ -1,0 +1,57 @@
+{
+  "relative_tolerance": 1e-09,
+  "by_size": {
+    "20": {
+      "eligible": 748,
+      "closure_recovers": 691,
+      "closure_fails": 57,
+      "improved": 185,
+      "improved_pct": 26.77279305,
+      "improving_islands": 23,
+      "gain_pct_reference_diameter": {
+        "q1": 0.7168364,
+        "median": 2.22755011,
+        "q3": 5.99728069
+      }
+    },
+    "40": {
+      "eligible": 1080,
+      "closure_recovers": 1033,
+      "closure_fails": 47,
+      "improved": 423,
+      "improved_pct": 40.94869313,
+      "improving_islands": 27,
+      "gain_pct_reference_diameter": {
+        "q1": 0.53108619,
+        "median": 1.85025837,
+        "q3": 4.86897426
+      }
+    },
+    "80": {
+      "eligible": 1353,
+      "closure_recovers": 1318,
+      "closure_fails": 35,
+      "improved": 756,
+      "improved_pct": 57.35963581,
+      "improving_islands": 29,
+      "gain_pct_reference_diameter": {
+        "q1": 0.68926201,
+        "median": 2.0258606,
+        "q3": 5.56044712
+      }
+    }
+  },
+  "pooled": {
+    "eligible": 3181,
+    "closure_recovers": 3042,
+    "closure_fails": 139,
+    "improved": 1364,
+    "improved_pct": 44.83892176,
+    "improving_islands": 29,
+    "gain_pct_reference_diameter": {
+      "q1": 0.62392383,
+      "median": 2.02953682,
+      "q3": 5.45722452
+    }
+  }
+}

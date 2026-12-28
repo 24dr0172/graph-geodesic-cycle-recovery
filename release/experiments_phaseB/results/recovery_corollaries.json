@@ -1,0 +1,40 @@
+{
+  "retained": 2184,
+  "eligible": 1875,
+  "post_closure": {
+    "graphs": 75946,
+    "feasible": 1873,
+    "infeasible": 311,
+    "metric": {
+      "all": 1742,
+      "mixed": 131,
+      "none": 0
+    },
+    "diagram": {
+      "all": 1705,
+      "mixed": 159,
+      "none": 9
+    }
+  },
+  "diagram_margin": {
+    "strict_successes": 836,
+    "margin": 621,
+    "all_at_or_after_closure": 614,
+    "checked_graphs": 654,
+    "certified": 570,
+    "certified_graphs": 603,
+    "lifetime_bound_violations": 0
+  },
+  "protocol": {
+    "relative_tolerance": 1e-09,
+    "score_sensitivity": [
+      1e-12,
+      1e-06
+    ],
+    "arc_support_relative_slack": 1e-12,
+    "arc_slack_range": [
+      0,
+      1e-10
+    ]
+  }
+}

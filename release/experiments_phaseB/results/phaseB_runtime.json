@@ -1,0 +1,25 @@
+{
+  "cpu": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics",
+  "system": "Linux",
+  "arch": "x86_64",
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "pandas": "3.0.5",
+  "thread_limits": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "clock": "perf_counter_ns",
+  "selection_seed": 20261228,
+  "order_seed": 20261229,
+  "warmups_per_method": 1,
+  "pairs_per_draw": 5,
+  "draws": 207,
+  "pinched_per_cell": 10,
+  "coast_per_island_size": 1
+}

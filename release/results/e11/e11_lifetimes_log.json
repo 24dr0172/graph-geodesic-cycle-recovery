@@ -1,0 +1,12 @@
+{
+ "seconds": 2901,
+ "records": 107244,
+ "e5_valid_records": 107244,
+ "records_missing_in_e5": 0,
+ "valid_e5_records_missing_here": 0,
+ "recovery_disagreements": 0,
+ "ref_recovery_disagreements": 0,
+ "max_Lstar_abs_diff": 4.440892098500626e-16,
+ "lemma_recovering_pairs": 98378,
+ "lemma_violations": 0
+}

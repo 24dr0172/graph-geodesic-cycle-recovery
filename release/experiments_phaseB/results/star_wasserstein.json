@@ -1,0 +1,214 @@
+{
+  "ground_metric": "L_infinity",
+  "orders": [
+    1,
+    2
+  ],
+  "closure_k": 4,
+  "reference_bar": [
+    41.23105626,
+    59.56652519
+  ],
+  "candidate_rows": [
+    {
+      "k": 2,
+      "recovers": false,
+      "ordered_entry": 116.35213899,
+      "ordered_filling": 116.35213899,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    },
+    {
+      "k": 3,
+      "recovers": false,
+      "ordered_entry": 113.49276133,
+      "ordered_filling": 113.49276133,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    },
+    {
+      "k": 4,
+      "recovers": true,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 50.00648086,
+      "bars": [
+        [
+          41.23105626,
+          50.00648086
+        ]
+      ],
+      "W1": 9.560044329714444,
+      "W1_reference_matches": [
+        0
+      ],
+      "W2": 9.560044329714444,
+      "W2_reference_matches": [
+        0
+      ]
+    },
+    {
+      "k": 5,
+      "recovers": false,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 41.23105626,
+      "bars": [
+        [
+          38.27531842,
+          40.0051979
+        ],
+        [
+          48.84669897,
+          51.40372499
+        ]
+      ],
+      "W1": 9.02773993846979,
+      "W1_reference_matches": [
+        1
+      ],
+      "W2": 8.208497294515967,
+      "W2_reference_matches": [
+        1
+      ]
+    },
+    {
+      "k": 6,
+      "recovers": false,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 41.23105626,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    },
+    {
+      "k": 7,
+      "recovers": false,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 41.23105626,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    },
+    {
+      "k": 8,
+      "recovers": false,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 41.23105626,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    },
+    {
+      "k": 9,
+      "recovers": false,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 41.23105626,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    },
+    {
+      "k": 10,
+      "recovers": false,
+      "ordered_entry": 41.23105626,
+      "ordered_filling": 41.23105626,
+      "bars": [],
+      "W1": 9.167734466814021,
+      "W1_reference_matches": [
+        "delete_reference"
+      ],
+      "W2": 9.167734466814021,
+      "W2_reference_matches": [
+        "delete_reference"
+      ]
+    }
+  ],
+  "comparisons": {
+    "W1_full": {
+      "unique_minimiser": 5,
+      "next_best_k": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gap": 0.1399945283442321
+    },
+    "W1_post_closure": {
+      "unique_minimiser": 5,
+      "next_best_k": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gap": 0.1399945283442321
+    },
+    "W2_full": {
+      "unique_minimiser": 5,
+      "next_best_k": [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gap": 0.9592371722980548
+    },
+    "W2_post_closure": {
+      "unique_minimiser": 5,
+      "next_best_k": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gap": 0.9592371722980548
+    }
+  },
+  "verification": "Exact radical comparisons of W1 and squared W2; displayed values are rounded."
+}

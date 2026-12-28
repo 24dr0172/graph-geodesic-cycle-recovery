@@ -1,0 +1,8 @@
+{
+ "seconds": 55,
+ "samples": 3020,
+ "records": 107244,
+ "records_not_in_e5": 0,
+ "e5_records_missing_here": 0,
+ "max_EM_orig_diff": 1.7763568394002505e-15
+}

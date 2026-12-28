@@ -1,0 +1,2351 @@
+{
+ "planned_total": 4350,
+ "islands": 29,
+ "pilot_seeds_reused": false,
+ "ne_version": "5.1.1",
+ "theorem_checks": {
+  "closure_EM_coast_ok": 4350,
+  "closure_EM_poly_ok": 4350,
+  "eps_zero_coast_ok": 4350,
+  "eps_zero_poly_ok": 4350,
+  "lost_stays_lost_ok": 4350
+ },
+ "by_n": {
+  "20": {
+   "planned": 1450,
+   "sample_poly_simple": 1255,
+   "valid_ref_coast": 1439,
+   "retained_coast_Lstar_ge_0.10": 1408,
+   "valid_ref_poly": 1446,
+   "recoverable_coast": 748,
+   "K_recovers_given_R": 0.9237967914438503,
+   "K_recovers_ci": [
+    0.8769384285885454,
+    0.9590177912463936
+   ],
+   "kA_fallback_gt5": 68,
+   "kA_recovers_given_R": 0.7098930481283422,
+   "kA_recovers_ci": [
+    0.671848325478138,
+    0.7438950174664462
+   ],
+   "coast_full": {
+    "N": 1439,
+    "with_R": 748,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9867963863794301,
+    "EM": {
+     "counts": {
+      "success": 277,
+      "tie": 135,
+      "failure": 336,
+      "none": 691
+     },
+     "failure_rate_all": 0.2334954829742877,
+     "failure_rate_given_R": 0.44919786096256686,
+     "failure_ci_given_R": [
+      0.39743497109826587,
+      0.4973336870026525
+     ],
+     "smallest_count": 450,
+     "smallest_rate_given_R": 0.6016042780748663,
+     "smallest_ci_given_R": [
+      0.5578556491495825,
+      0.648957258171232
+     ],
+     "largest_rate_given_R": 0.5053475935828877,
+     "uniform_rate_given_R": 0.5352598874117039,
+     "price_zero_share_given_R": 0.5508021390374331,
+     "strict_price": {
+      "count": 336,
+      "median": 0.03407701012226942,
+      "q25": 0.013092973070792883,
+      "q75": 0.07744451943545883,
+      "max": 0.2988430756875356,
+      "median_ci": [
+       0.03037585331606844,
+       0.03954863776306003
+      ]
+     },
+     "strict_all_pre_closure": 336
+    },
+    "ED": {
+     "counts": {
+      "success": 183,
+      "tie": 565,
+      "failure": 0,
+      "none": 691
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 506,
+     "smallest_rate_given_R": 0.6764705882352942,
+     "smallest_ci_given_R": [
+      0.6422317587031702,
+      0.7099883399590521
+     ],
+     "largest_rate_given_R": 0.26336898395721925,
+     "uniform_rate_given_R": 0.2804595843454368,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 270,
+      "rate": 0.3609625668449198
+     },
+     "agree_lose": {
+      "count": 337,
+      "rate": 0.4505347593582888
+     },
+     "agree_mixed": {
+      "count": 134,
+      "rate": 0.17914438502673796
+     },
+     "disjoint": {
+      "count": 7,
+      "rate": 0.009358288770053475
+     }
+    }
+   },
+   "coast_leK": {
+    "N": 1439,
+    "with_R": 748,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9916608756080612,
+    "EM": {
+     "counts": {
+      "success": 285,
+      "tie": 127,
+      "failure": 336,
+      "none": 691
+     },
+     "failure_rate_all": 0.2334954829742877,
+     "failure_rate_given_R": 0.44919786096256686,
+     "failure_ci_given_R": [
+      0.39743497109826587,
+      0.4973336870026525
+     ],
+     "smallest_count": 450,
+     "smallest_rate_given_R": 0.6016042780748663,
+     "smallest_ci_given_R": [
+      0.5578556491495825,
+      0.648957258171232
+     ],
+     "largest_rate_given_R": 0.47459893048128343,
+     "uniform_rate_given_R": 0.545530843191271,
+     "price_zero_share_given_R": 0.5508021390374331,
+     "strict_price": {
+      "count": 336,
+      "median": 0.03407701012226942,
+      "q25": 0.013092973070792883,
+      "q75": 0.07744451943545883,
+      "max": 0.2988430756875356,
+      "median_ci": [
+       0.03037585331606844,
+       0.03954863776306003
+      ]
+     },
+     "strict_all_pre_closure": 336
+    },
+    "ED": {
+     "counts": {
+      "success": 213,
+      "tie": 530,
+      "failure": 5,
+      "none": 691
+     },
+     "failure_rate_all": 0.0034746351633078527,
+     "failure_rate_given_R": 0.0066844919786096255,
+     "failure_ci_given_R": [
+      0.0,
+      0.016260635280771416
+     ],
+     "smallest_count": 506,
+     "smallest_rate_given_R": 0.6764705882352942,
+     "smallest_ci_given_R": [
+      0.6422317587031702,
+      0.7099883399590521
+     ],
+     "largest_rate_given_R": 0.08155080213903744,
+     "uniform_rate_given_R": 0.4119571864558495,
+     "price_zero_share_given_R": 0.9933155080213903,
+     "strict_price": {
+      "count": 5,
+      "median": 0.1360760486667224,
+      "q25": 0.13272026294086484,
+      "q75": 0.2076593997709197,
+      "max": 0.5674066696786235,
+      "median_ci": [
+       0.1360760486667224,
+       0.35006346630974416
+      ]
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 282,
+      "rate": 0.3770053475935829
+     },
+     "agree_lose": {
+      "count": 337,
+      "rate": 0.4505347593582888
+     },
+     "agree_mixed": {
+      "count": 126,
+      "rate": 0.16844919786096257
+     },
+     "disjoint": {
+      "count": 3,
+      "rate": 0.004010695187165776
+     }
+    }
+   },
+   "coast_geK": {
+    "N": 1439,
+    "with_R": 691,
+    "lost_all_R_from_full": 57,
+    "ED_full_tie_rate": 0.990271021542738,
+    "EM": {
+     "counts": {
+      "success": 626,
+      "tie": 65,
+      "failure": 0,
+      "none": 748
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.09406657018813314,
+     "uniform_rate_given_R": 0.07368901600088287,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     },
+     "strict_all_pre_closure": 0
+    },
+    "ED": {
+     "counts": {
+      "success": 550,
+      "tie": 141,
+      "failure": 0,
+      "none": 748
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.2040520984081042,
+     "uniform_rate_given_R": 0.17005448794841832,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 617,
+      "rate": 0.8929088277858177
+     },
+     "agree_lose": {
+      "count": 0,
+      "rate": 0.0
+     },
+     "agree_mixed": {
+      "count": 65,
+      "rate": 0.09406657018813314
+     },
+     "disjoint": {
+      "count": 9,
+      "rate": 0.013024602026049204
+     }
+    }
+   },
+   "poly_full": {
+    "N": 1439,
+    "with_R": 748,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.7859624739402363,
+    "EM": {
+     "counts": {
+      "success": 529,
+      "tie": 126,
+      "failure": 93,
+      "none": 691
+     },
+     "failure_rate_all": 0.06462821403752605,
+     "failure_rate_given_R": 0.12433155080213903,
+     "failure_ci_given_R": [
+      0.08895535105657805,
+      0.16838785615715562
+     ],
+     "smallest_count": 200,
+     "smallest_rate_given_R": 0.26737967914438504,
+     "smallest_ci_given_R": [
+      0.1891891891891892,
+      0.3646459232383204
+     ],
+     "largest_rate_given_R": 0.19385026737967914,
+     "uniform_rate_given_R": 0.20776940622115989,
+     "price_zero_share_given_R": 0.8756684491978609,
+     "strict_price": {
+      "count": 93,
+      "median": 0.03322710421090976,
+      "q25": 0.011624024446028662,
+      "q75": 0.062282282448530846,
+      "max": 0.29856254457749626,
+      "median_ci": [
+       0.025492159780209994,
+       0.041621002757608355
+      ]
+     },
+     "strict_all_pre_closure": 93
+    },
+    "ED": {
+     "counts": {
+      "success": 357,
+      "tie": 383,
+      "failure": 8,
+      "none": 691
+     },
+     "failure_rate_all": 0.005559416261292564,
+     "failure_rate_given_R": 0.0106951871657754,
+     "failure_ci_given_R": [
+      0.0034800770172724927,
+      0.01907382948187283
+     ],
+     "smallest_count": 336,
+     "smallest_rate_given_R": 0.44919786096256686,
+     "smallest_ci_given_R": [
+      0.3516642396505097,
+      0.5542711413829988
+     ],
+     "largest_rate_given_R": 0.2580213903743315,
+     "uniform_rate_given_R": 0.2576399835266617,
+     "price_zero_share_given_R": 0.9893048128342246,
+     "strict_price": {
+      "count": 8,
+      "median": 0.04481176631493215,
+      "q25": 0.025860501311582823,
+      "q75": 0.0556290835660251,
+      "max": 0.10430481870143754,
+      "median_ci": [
+       0.017435090558508795,
+       0.05336936555161072
+      ]
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 528,
+      "rate": 0.7058823529411765
+     },
+     "agree_lose": {
+      "count": 94,
+      "rate": 0.12566844919786097
+     },
+     "agree_mixed": {
+      "count": 124,
+      "rate": 0.1657754010695187
+     },
+     "disjoint": {
+      "count": 2,
+      "rate": 0.00267379679144385
+     }
+    }
+   },
+   "poly_geK": {
+    "N": 1439,
+    "with_R": 691,
+    "lost_all_R_from_full": 57,
+    "ED_full_tie_rate": 0.8220986796386379,
+    "EM": {
+     "counts": {
+      "success": 626,
+      "tie": 65,
+      "failure": 0,
+      "none": 748
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.09406657018813314,
+     "uniform_rate_given_R": 0.07476958641936934,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     },
+     "strict_all_pre_closure": 0
+    },
+    "ED": {
+     "counts": {
+      "success": 555,
+      "tie": 136,
+      "failure": 0,
+      "none": 748
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.19681620839363242,
+     "uniform_rate_given_R": 0.1643310408271675,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 626,
+      "rate": 0.9059334298118669
+     },
+     "agree_lose": {
+      "count": 0,
+      "rate": 0.0
+     },
+     "agree_mixed": {
+      "count": 65,
+      "rate": 0.09406657018813314
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_long_full": {
+    "N": 1408,
+    "with_R": 742,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9907670454545454,
+    "EM": {
+     "counts": {
+      "success": 276,
+      "tie": 134,
+      "failure": 332,
+      "none": 666
+     },
+     "failure_rate_all": 0.23579545454545456,
+     "failure_rate_given_R": 0.4474393530997305,
+     "failure_ci_given_R": [
+      0.39647901519347667,
+      0.494873417721519
+     ],
+     "smallest_count": 446,
+     "smallest_rate_given_R": 0.601078167115903,
+     "smallest_ci_given_R": [
+      0.5588646359637963,
+      0.6483362259970458
+     ],
+     "largest_rate_given_R": 0.5026954177897575,
+     "uniform_rate_given_R": 0.533523444452769,
+     "price_zero_share_given_R": 0.5525606469002695,
+     "strict_price": {
+      "count": 332,
+      "median": 0.03407701012226942,
+      "q25": 0.013092973070792883,
+      "q75": 0.07744451943545883,
+      "max": 0.2988430756875356,
+      "median_ci": [
+       0.02982929139545118,
+       0.03954863776306003
+      ]
+     },
+     "strict_all_pre_closure": 332
+    },
+    "ED": {
+     "counts": {
+      "success": 182,
+      "tie": 560,
+      "failure": 0,
+      "none": 666
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 501,
+     "smallest_rate_given_R": 0.6752021563342318,
+     "smallest_ci_given_R": [
+      0.6408233746019067,
+      0.7081305323742829
+     ],
+     "largest_rate_given_R": 0.26549865229110514,
+     "uniform_rate_given_R": 0.28133360504337196,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 270,
+      "rate": 0.3638814016172507
+     },
+     "agree_lose": {
+      "count": 332,
+      "rate": 0.4474393530997305
+     },
+     "agree_mixed": {
+      "count": 134,
+      "rate": 0.18059299191374664
+     },
+     "disjoint": {
+      "count": 6,
+      "rate": 0.008086253369272238
+     }
+    }
+   },
+   "paired_identical_both_R": {
+    "N_paired": 748,
+    "EM_fail_coast": 336,
+    "EM_fail_poly": 93,
+    "EM_fail_diff_coast_minus_poly": 0.32486631016042783,
+    "EM_fail_diff_ci": [
+     0.24748619561938534,
+     0.39338452588205447
+    ],
+    "ED_full_tie_coast": 731,
+    "ED_full_tie_poly": 441,
+    "ED_full_tie_diff_ci": [
+     0.2348941925763594,
+     0.5286105848736681
+    ]
+   },
+   "bar_audit_kA": {
+    "N": 1439,
+    "bar_yes": 563,
+    "class_yes": 390,
+    "disagree_total": 173,
+    "immediate_fill_lost": 100,
+    "disagree_k_below_kc": 138
+   }
+  },
+  "40": {
+   "planned": 1450,
+   "sample_poly_simple": 1186,
+   "valid_ref_coast": 1450,
+   "retained_coast_Lstar_ge_0.10": 1449,
+   "valid_ref_poly": 1450,
+   "recoverable_coast": 1080,
+   "K_recovers_given_R": 0.9564814814814815,
+   "K_recovers_ci": [
+    0.9253386624359288,
+    0.9803221502096836
+   ],
+   "kA_fallback_gt5": 152,
+   "kA_recovers_given_R": 0.5351851851851852,
+   "kA_recovers_ci": [
+    0.4821549059795693,
+    0.5818504180298073
+   ],
+   "coast_full": {
+    "N": 1450,
+    "with_R": 1080,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9551724137931035,
+    "EM": {
+     "counts": {
+      "success": 476,
+      "tie": 165,
+      "failure": 439,
+      "none": 370
+     },
+     "failure_rate_all": 0.3027586206896552,
+     "failure_rate_given_R": 0.4064814814814815,
+     "failure_ci_given_R": [
+      0.319922815202504,
+      0.4875016530692045
+     ],
+     "smallest_count": 597,
+     "smallest_rate_given_R": 0.5527777777777778,
+     "smallest_ci_given_R": [
+      0.4416502258578213,
+      0.658309584876983
+     ],
+     "largest_rate_given_R": 0.4324074074074074,
+     "uniform_rate_given_R": 0.461467191822584,
+     "price_zero_share_given_R": 0.5935185185185186,
+     "strict_price": {
+      "count": 439,
+      "median": 0.02666852368665452,
+      "q25": 0.00787160331956489,
+      "q75": 0.05943356069011661,
+      "max": 0.2772332795923528,
+      "median_ci": [
+       0.019353075095039442,
+       0.03385940826606684
+      ]
+     },
+     "strict_all_pre_closure": 439
+    },
+    "ED": {
+     "counts": {
+      "success": 282,
+      "tie": 798,
+      "failure": 0,
+      "none": 370
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 767,
+     "smallest_rate_given_R": 0.7101851851851851,
+     "smallest_ci_given_R": [
+      0.6417463979164921,
+      0.7688599079641497
+     ],
+     "largest_rate_given_R": 0.12222222222222222,
+     "uniform_rate_given_R": 0.15183976665368737,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 476,
+      "rate": 0.44074074074074077
+     },
+     "agree_lose": {
+      "count": 439,
+      "rate": 0.4064814814814815
+     },
+     "agree_mixed": {
+      "count": 165,
+      "rate": 0.1527777777777778
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_leK": {
+    "N": 1450,
+    "with_R": 1080,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9689655172413794,
+    "EM": {
+     "counts": {
+      "success": 476,
+      "tie": 165,
+      "failure": 439,
+      "none": 370
+     },
+     "failure_rate_all": 0.3027586206896552,
+     "failure_rate_given_R": 0.4064814814814815,
+     "failure_ci_given_R": [
+      0.319922815202504,
+      0.4875016530692045
+     ],
+     "smallest_count": 597,
+     "smallest_rate_given_R": 0.5527777777777778,
+     "smallest_ci_given_R": [
+      0.4416502258578213,
+      0.658309584876983
+     ],
+     "largest_rate_given_R": 0.4185185185185185,
+     "uniform_rate_given_R": 0.48958561243283466,
+     "price_zero_share_given_R": 0.5935185185185186,
+     "strict_price": {
+      "count": 439,
+      "median": 0.02666852368665452,
+      "q25": 0.00787160331956489,
+      "q75": 0.05943356069011661,
+      "max": 0.2772332795923528,
+      "median_ci": [
+       0.019353075095039442,
+       0.03385940826606684
+      ]
+     },
+     "strict_all_pre_closure": 439
+    },
+    "ED": {
+     "counts": {
+      "success": 293,
+      "tie": 787,
+      "failure": 0,
+      "none": 370
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 767,
+     "smallest_rate_given_R": 0.7101851851851851,
+     "smallest_ci_given_R": [
+      0.6417463979164921,
+      0.7688599079641497
+     ],
+     "largest_rate_given_R": 0.04351851851851852,
+     "uniform_rate_given_R": 0.39116326060770507,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 476,
+      "rate": 0.44074074074074077
+     },
+     "agree_lose": {
+      "count": 439,
+      "rate": 0.4064814814814815
+     },
+     "agree_mixed": {
+      "count": 165,
+      "rate": 0.1527777777777778
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_geK": {
+    "N": 1450,
+    "with_R": 1033,
+    "lost_all_R_from_full": 47,
+    "ED_full_tie_rate": 0.96,
+    "EM": {
+     "counts": {
+      "success": 995,
+      "tie": 38,
+      "failure": 0,
+      "none": 417
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.036786060019361085,
+     "uniform_rate_given_R": 0.031242090132676446,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     },
+     "strict_all_pre_closure": 0
+    },
+    "ED": {
+     "counts": {
+      "success": 948,
+      "tie": 85,
+      "failure": 0,
+      "none": 417
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.08228460793804453,
+     "uniform_rate_given_R": 0.07306679113480556,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 995,
+      "rate": 0.9632139399806389
+     },
+     "agree_lose": {
+      "count": 0,
+      "rate": 0.0
+     },
+     "agree_mixed": {
+      "count": 38,
+      "rate": 0.036786060019361085
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "poly_full": {
+    "N": 1450,
+    "with_R": 1080,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.6841379310344827,
+    "EM": {
+     "counts": {
+      "success": 732,
+      "tie": 123,
+      "failure": 225,
+      "none": 370
+     },
+     "failure_rate_all": 0.15517241379310345,
+     "failure_rate_given_R": 0.20833333333333334,
+     "failure_ci_given_R": [
+      0.14334389469794134,
+      0.28766071690752354
+     ],
+     "smallest_count": 344,
+     "smallest_rate_given_R": 0.31851851851851853,
+     "smallest_ci_given_R": [
+      0.2137497047365545,
+      0.4411866627839255
+     ],
+     "largest_rate_given_R": 0.22592592592592592,
+     "uniform_rate_given_R": 0.2440308196639896,
+     "price_zero_share_given_R": 0.7916666666666666,
+     "strict_price": {
+      "count": 225,
+      "median": 0.023210670359197005,
+      "q25": 0.007300307206671117,
+      "q75": 0.059255094089721135,
+      "max": 0.30157080090664723,
+      "median_ci": [
+       0.016744163773906622,
+       0.030420442246455147
+      ]
+     },
+     "strict_all_pre_closure": 225
+    },
+    "ED": {
+     "counts": {
+      "success": 539,
+      "tie": 536,
+      "failure": 5,
+      "none": 370
+     },
+     "failure_rate_all": 0.0034482758620689655,
+     "failure_rate_given_R": 0.004629629629629629,
+     "failure_ci_given_R": [
+      0.0008936550491510277,
+      0.009434209744797957
+     ],
+     "smallest_count": 512,
+     "smallest_rate_given_R": 0.4740740740740741,
+     "smallest_ci_given_R": [
+      0.35875805559420504,
+      0.5987442704354469
+     ],
+     "largest_rate_given_R": 0.12407407407407407,
+     "uniform_rate_given_R": 0.14278109012376514,
+     "price_zero_share_given_R": 0.9953703703703703,
+     "strict_price": {
+      "count": 5,
+      "median": 0.026579004840112122,
+      "q25": 0.0199766333957042,
+      "q75": 0.043867247822532845,
+      "max": 0.24117253121825757,
+      "median_ci": [
+       0.0199766333957042,
+       0.24117253121825757
+      ]
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 731,
+      "rate": 0.6768518518518518
+     },
+     "agree_lose": {
+      "count": 225,
+      "rate": 0.20833333333333334
+     },
+     "agree_mixed": {
+      "count": 123,
+      "rate": 0.11388888888888889
+     },
+     "disjoint": {
+      "count": 1,
+      "rate": 0.000925925925925926
+     }
+    }
+   },
+   "poly_geK": {
+    "N": 1450,
+    "with_R": 1033,
+    "lost_all_R_from_full": 47,
+    "ED_full_tie_rate": 0.7468965517241379,
+    "EM": {
+     "counts": {
+      "success": 992,
+      "tie": 41,
+      "failure": 0,
+      "none": 417
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.03969022265246854,
+     "uniform_rate_given_R": 0.0342871063048348,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     },
+     "strict_all_pre_closure": 0
+    },
+    "ED": {
+     "counts": {
+      "success": 949,
+      "tie": 84,
+      "failure": 0,
+      "none": 417
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.08131655372700872,
+     "uniform_rate_given_R": 0.07249734748125508,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 992,
+      "rate": 0.9603097773475314
+     },
+     "agree_lose": {
+      "count": 0,
+      "rate": 0.0
+     },
+     "agree_mixed": {
+      "count": 41,
+      "rate": 0.03969022265246854
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_long_full": {
+    "N": 1449,
+    "with_R": 1080,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9551414768806074,
+    "EM": {
+     "counts": {
+      "success": 476,
+      "tie": 165,
+      "failure": 439,
+      "none": 369
+     },
+     "failure_rate_all": 0.30296756383712903,
+     "failure_rate_given_R": 0.4064814814814815,
+     "failure_ci_given_R": [
+      0.319922815202504,
+      0.4875016530692045
+     ],
+     "smallest_count": 597,
+     "smallest_rate_given_R": 0.5527777777777778,
+     "smallest_ci_given_R": [
+      0.4416502258578213,
+      0.658309584876983
+     ],
+     "largest_rate_given_R": 0.4324074074074074,
+     "uniform_rate_given_R": 0.461467191822584,
+     "price_zero_share_given_R": 0.5935185185185186,
+     "strict_price": {
+      "count": 439,
+      "median": 0.02666852368665452,
+      "q25": 0.00787160331956489,
+      "q75": 0.05943356069011661,
+      "max": 0.2772332795923528,
+      "median_ci": [
+       0.019353075095039442,
+       0.03385940826606684
+      ]
+     },
+     "strict_all_pre_closure": 439
+    },
+    "ED": {
+     "counts": {
+      "success": 282,
+      "tie": 798,
+      "failure": 0,
+      "none": 369
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 767,
+     "smallest_rate_given_R": 0.7101851851851851,
+     "smallest_ci_given_R": [
+      0.6417463979164921,
+      0.7688599079641497
+     ],
+     "largest_rate_given_R": 0.12222222222222222,
+     "uniform_rate_given_R": 0.15183976665368737,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 476,
+      "rate": 0.44074074074074077
+     },
+     "agree_lose": {
+      "count": 439,
+      "rate": 0.4064814814814815
+     },
+     "agree_mixed": {
+      "count": 165,
+      "rate": 0.1527777777777778
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "paired_identical_both_R": {
+    "N_paired": 1080,
+    "EM_fail_coast": 439,
+    "EM_fail_poly": 225,
+    "EM_fail_diff_coast_minus_poly": 0.19814814814814816,
+    "EM_fail_diff_ci": [
+     0.1045761414808065,
+     0.28518297612240473
+    ],
+    "ED_full_tie_coast": 1015,
+    "ED_full_tie_poly": 622,
+    "ED_full_tie_diff_ci": [
+     0.21971138722868827,
+     0.5104715154480638
+    ]
+   },
+   "bar_audit_kA": {
+    "N": 1450,
+    "bar_yes": 746,
+    "class_yes": 510,
+    "disagree_total": 236,
+    "immediate_fill_lost": 183,
+    "disagree_k_below_kc": 233
+   }
+  },
+  "80": {
+   "planned": 1450,
+   "sample_poly_simple": 998,
+   "valid_ref_coast": 1450,
+   "retained_coast_Lstar_ge_0.10": 1450,
+   "valid_ref_poly": 1450,
+   "recoverable_coast": 1353,
+   "K_recovers_given_R": 0.9741315594974131,
+   "K_recovers_ci": [
+    0.9492116726346487,
+    0.9928213778463953
+   ],
+   "kA_fallback_gt5": 363,
+   "kA_recovers_given_R": 0.41832963784183297,
+   "kA_recovers_ci": [
+    0.38823301091784634,
+    0.4479491193758775
+   ],
+   "coast_full": {
+    "N": 1450,
+    "with_R": 1353,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.8806896551724138,
+    "EM": {
+     "counts": {
+      "success": 731,
+      "tie": 136,
+      "failure": 486,
+      "none": 97
+     },
+     "failure_rate_all": 0.3351724137931035,
+     "failure_rate_given_R": 0.35920177383592017,
+     "failure_ci_given_R": [
+      0.2620910276848596,
+      0.4514211239091531
+     ],
+     "smallest_count": 618,
+     "smallest_rate_given_R": 0.4567627494456763,
+     "smallest_ci_given_R": [
+      0.3438792683432505,
+      0.5665797136617325
+     ],
+     "largest_rate_given_R": 0.37176644493717664,
+     "uniform_rate_given_R": 0.39565125511956795,
+     "price_zero_share_given_R": 0.6407982261640798,
+     "strict_price": {
+      "count": 486,
+      "median": 0.020469336584089323,
+      "q25": 0.007145642817982471,
+      "q75": 0.06916455612946404,
+      "max": 0.2626333733180978,
+      "median_ci": [
+       0.015557192935592504,
+       0.027823173675348596
+      ]
+     },
+     "strict_all_pre_closure": 486
+    },
+    "ED": {
+     "counts": {
+      "success": 460,
+      "tie": 893,
+      "failure": 0,
+      "none": 97
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 868,
+     "smallest_rate_given_R": 0.6415373244641537,
+     "smallest_ci_given_R": [
+      0.5564266870064608,
+      0.7148224986351466
+     ],
+     "largest_rate_given_R": 0.04951958610495196,
+     "uniform_rate_given_R": 0.06852121150822478,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 731,
+      "rate": 0.5402808573540281
+     },
+     "agree_lose": {
+      "count": 486,
+      "rate": 0.35920177383592017
+     },
+     "agree_mixed": {
+      "count": 136,
+      "rate": 0.10051736881005174
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_leK": {
+    "N": 1450,
+    "with_R": 1353,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.9013793103448275,
+    "EM": {
+     "counts": {
+      "success": 731,
+      "tie": 136,
+      "failure": 486,
+      "none": 97
+     },
+     "failure_rate_all": 0.3351724137931035,
+     "failure_rate_given_R": 0.35920177383592017,
+     "failure_ci_given_R": [
+      0.2620910276848596,
+      0.4514211239091531
+     ],
+     "smallest_count": 618,
+     "smallest_rate_given_R": 0.4567627494456763,
+     "smallest_ci_given_R": [
+      0.3438792683432505,
+      0.5665797136617325
+     ],
+     "largest_rate_given_R": 0.36659275683665926,
+     "uniform_rate_given_R": 0.4063763498842409,
+     "price_zero_share_given_R": 0.6407982261640798,
+     "strict_price": {
+      "count": 486,
+      "median": 0.020469336584089323,
+      "q25": 0.007145642817982471,
+      "q75": 0.06916455612946404,
+      "max": 0.2626333733180978,
+      "median_ci": [
+       0.015557192935592504,
+       0.027823173675348596
+      ]
+     },
+     "strict_all_pre_closure": 486
+    },
+    "ED": {
+     "counts": {
+      "success": 460,
+      "tie": 893,
+      "failure": 0,
+      "none": 97
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 868,
+     "smallest_rate_given_R": 0.6415373244641537,
+     "smallest_ci_given_R": [
+      0.5564266870064608,
+      0.7148224986351466
+     ],
+     "largest_rate_given_R": 0.025868440502586843,
+     "uniform_rate_given_R": 0.30009226159757924,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 731,
+      "rate": 0.5402808573540281
+     },
+     "agree_lose": {
+      "count": 486,
+      "rate": 0.35920177383592017
+     },
+     "agree_mixed": {
+      "count": 136,
+      "rate": 0.10051736881005174
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_geK": {
+    "N": 1450,
+    "with_R": 1318,
+    "lost_all_R_from_full": 35,
+    "ED_full_tie_rate": 0.8951724137931034,
+    "EM": {
+     "counts": {
+      "success": 1299,
+      "tie": 19,
+      "failure": 0,
+      "none": 132
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.014415781487101669,
+     "uniform_rate_given_R": 0.011436823008110598,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     },
+     "strict_all_pre_closure": 0
+    },
+    "ED": {
+     "counts": {
+      "success": 1286,
+      "tie": 32,
+      "failure": 0,
+      "none": 132
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.024279210925644917,
+     "uniform_rate_given_R": 0.022801106132417644,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 1299,
+      "rate": 0.9855842185128983
+     },
+     "agree_lose": {
+      "count": 0,
+      "rate": 0.0
+     },
+     "agree_mixed": {
+      "count": 19,
+      "rate": 0.014415781487101669
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "poly_full": {
+    "N": 1450,
+    "with_R": 1353,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.5924137931034483,
+    "EM": {
+     "counts": {
+      "success": 973,
+      "tie": 112,
+      "failure": 268,
+      "none": 97
+     },
+     "failure_rate_all": 0.18482758620689654,
+     "failure_rate_given_R": 0.19807834441980784,
+     "failure_ci_given_R": [
+      0.13058652742206128,
+      0.2727323991797676
+     ],
+     "smallest_count": 376,
+     "smallest_rate_given_R": 0.2779009608277901,
+     "smallest_ci_given_R": [
+      0.18523614575700803,
+      0.37896262971061234
+     ],
+     "largest_rate_given_R": 0.20546932742054694,
+     "uniform_rate_given_R": 0.2202129375661676,
+     "price_zero_share_given_R": 0.8019216555801921,
+     "strict_price": {
+      "count": 268,
+      "median": 0.022299741105720118,
+      "q25": 0.007906697258891988,
+      "q75": 0.06304199085050113,
+      "max": 0.24007539607276926,
+      "median_ci": [
+       0.019194983104970118,
+       0.027779617222306985
+      ]
+     },
+     "strict_all_pre_closure": 268
+    },
+    "ED": {
+     "counts": {
+      "success": 745,
+      "tie": 606,
+      "failure": 2,
+      "none": 97
+     },
+     "failure_rate_all": 0.001379310344827586,
+     "failure_rate_given_R": 0.0014781966001478197,
+     "failure_ci_given_R": [
+      0.0,
+      0.004545454545454545
+     ],
+     "smallest_count": 584,
+     "smallest_rate_given_R": 0.43163340724316335,
+     "smallest_ci_given_R": [
+      0.31402841258107844,
+      0.550356764409934
+     ],
+     "largest_rate_given_R": 0.04951958610495196,
+     "uniform_rate_given_R": 0.06270490977778871,
+     "price_zero_share_given_R": 0.9985218033998522,
+     "strict_price": {
+      "count": 2,
+      "median": 0.05050889695563717,
+      "q25": 0.029782692414414558,
+      "q75": 0.07123510149685978,
+      "max": 0.0919613060380824,
+      "median_ci": [
+       0.05050889695563717,
+       0.05050889695563717
+      ]
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 973,
+      "rate": 0.7191426459719142
+     },
+     "agree_lose": {
+      "count": 268,
+      "rate": 0.19807834441980784
+     },
+     "agree_mixed": {
+      "count": 112,
+      "rate": 0.0827790096082779
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "poly_geK": {
+    "N": 1450,
+    "with_R": 1318,
+    "lost_all_R_from_full": 35,
+    "ED_full_tie_rate": 0.6689655172413793,
+    "EM": {
+     "counts": {
+      "success": 1298,
+      "tie": 20,
+      "failure": 0,
+      "none": 132
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.015174506828528073,
+     "uniform_rate_given_R": 0.01276493685955507,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     },
+     "strict_all_pre_closure": 0
+    },
+    "ED": {
+     "counts": {
+      "success": 1286,
+      "tie": 32,
+      "failure": 0,
+      "none": 132
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 0,
+     "smallest_rate_given_R": 0.0,
+     "smallest_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "largest_rate_given_R": 0.024279210925644917,
+     "uniform_rate_given_R": 0.022801106132417644,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 1298,
+      "rate": 0.9848254931714719
+     },
+     "agree_lose": {
+      "count": 0,
+      "rate": 0.0
+     },
+     "agree_mixed": {
+      "count": 20,
+      "rate": 0.015174506828528073
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "coast_long_full": {
+    "N": 1450,
+    "with_R": 1353,
+    "lost_all_R_from_full": 0,
+    "ED_full_tie_rate": 0.8806896551724138,
+    "EM": {
+     "counts": {
+      "success": 731,
+      "tie": 136,
+      "failure": 486,
+      "none": 97
+     },
+     "failure_rate_all": 0.3351724137931035,
+     "failure_rate_given_R": 0.35920177383592017,
+     "failure_ci_given_R": [
+      0.2620910276848596,
+      0.4514211239091531
+     ],
+     "smallest_count": 618,
+     "smallest_rate_given_R": 0.4567627494456763,
+     "smallest_ci_given_R": [
+      0.3438792683432505,
+      0.5665797136617325
+     ],
+     "largest_rate_given_R": 0.37176644493717664,
+     "uniform_rate_given_R": 0.39565125511956795,
+     "price_zero_share_given_R": 0.6407982261640798,
+     "strict_price": {
+      "count": 486,
+      "median": 0.020469336584089323,
+      "q25": 0.007145642817982471,
+      "q75": 0.06916455612946404,
+      "max": 0.2626333733180978,
+      "median_ci": [
+       0.015557192935592504,
+       0.027823173675348596
+      ]
+     },
+     "strict_all_pre_closure": 486
+    },
+    "ED": {
+     "counts": {
+      "success": 460,
+      "tie": 893,
+      "failure": 0,
+      "none": 97
+     },
+     "failure_rate_all": 0.0,
+     "failure_rate_given_R": 0.0,
+     "failure_ci_given_R": [
+      0.0,
+      0.0
+     ],
+     "smallest_count": 868,
+     "smallest_rate_given_R": 0.6415373244641537,
+     "smallest_ci_given_R": [
+      0.5564266870064608,
+      0.7148224986351466
+     ],
+     "largest_rate_given_R": 0.04951958610495196,
+     "uniform_rate_given_R": 0.06852121150822478,
+     "price_zero_share_given_R": 1.0,
+     "strict_price": {
+      "count": 0
+     }
+    },
+    "overlap_given_R": {
+     "agree_recover": {
+      "count": 731,
+      "rate": 0.5402808573540281
+     },
+     "agree_lose": {
+      "count": 486,
+      "rate": 0.35920177383592017
+     },
+     "agree_mixed": {
+      "count": 136,
+      "rate": 0.10051736881005174
+     },
+     "disjoint": {
+      "count": 0,
+      "rate": 0.0
+     }
+    }
+   },
+   "paired_identical_both_R": {
+    "N_paired": 1353,
+    "EM_fail_coast": 486,
+    "EM_fail_poly": 268,
+    "EM_fail_diff_coast_minus_poly": 0.16112342941611235,
+    "EM_fail_diff_ci": [
+     0.08157018359284221,
+     0.24926303008265752
+    ],
+    "ED_full_tie_coast": 1180,
+    "ED_full_tie_poly": 762,
+    "ED_full_tie_diff_ci": [
+     0.17015129439146287,
+     0.45634470634842034
+    ]
+   },
+   "bar_audit_kA": {
+    "N": 1450,
+    "bar_yes": 719,
+    "class_yes": 500,
+    "disagree_total": 219,
+    "immediate_fill_lost": 156,
+    "disagree_k_below_kc": 217
+   }
+  }
+ },
+ "pooled_valid_coast": {
+  "valid_ref_coast": 4339,
+  "valid_ref_poly": 4346,
+  "coast_full": {
+   "N": 4339,
+   "with_R": 3181,
+   "lost_all_R_from_full": 0,
+   "ED_full_tie_rate": 0.9407697626181147,
+   "EM": {
+    "counts": {
+     "success": 1484,
+     "tie": 436,
+     "failure": 1261,
+     "none": 1158
+    },
+    "failure_rate_all": 0.29061995851578704,
+    "failure_rate_given_R": 0.3964162213140522,
+    "failure_ci_given_R": [
+     0.329928712406015,
+     0.46358993773779444
+    ],
+    "smallest_count": 1665,
+    "smallest_rate_given_R": 0.5234203080792204,
+    "smallest_ci_given_R": [
+     0.4393621600874771,
+     0.6083977173139983
+    ],
+    "largest_rate_given_R": 0.4237661112857592,
+    "uniform_rate_given_R": 0.4508252471327006,
+    "price_zero_share_given_R": 0.6035837786859478,
+    "strict_price": {
+     "count": 1261,
+     "median": 0.0267525990458427,
+     "q25": 0.008899362352056166,
+     "q75": 0.06817350516772391,
+     "max": 0.2988430756875356,
+     "median_ci": [
+      0.021160486924921562,
+      0.032857256712715506
+     ]
+    },
+    "strict_all_pre_closure": 1261
+   },
+   "ED": {
+    "counts": {
+     "success": 925,
+     "tie": 2256,
+     "failure": 0,
+     "none": 1158
+    },
+    "failure_rate_all": 0.0,
+    "failure_rate_given_R": 0.0,
+    "failure_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "smallest_count": 2141,
+    "smallest_rate_given_R": 0.6730587865451116,
+    "smallest_ci_given_R": [
+     0.6167957240151628,
+     0.7196047730555726
+    ],
+    "largest_rate_given_R": 0.12448915435397674,
+    "uniform_rate_given_R": 0.14664568256743074,
+    "price_zero_share_given_R": 1.0,
+    "strict_price": {
+     "count": 0
+    }
+   },
+   "overlap_given_R": {
+    "agree_recover": {
+     "count": 1477,
+     "rate": 0.46431939641622133
+    },
+    "agree_lose": {
+     "count": 1262,
+     "rate": 0.3967305878654511
+    },
+    "agree_mixed": {
+     "count": 435,
+     "rate": 0.13674944985853504
+    },
+    "disjoint": {
+     "count": 7,
+     "rate": 0.0022005658597925182
+    }
+   }
+  },
+  "coast_leK": {
+   "N": 4339,
+   "with_R": 3181,
+   "lost_all_R_from_full": 0,
+   "ED_full_tie_rate": 0.9539064300530076,
+   "EM": {
+    "counts": {
+     "success": 1492,
+     "tie": 428,
+     "failure": 1261,
+     "none": 1158
+    },
+    "failure_rate_all": 0.29061995851578704,
+    "failure_rate_given_R": 0.3964162213140522,
+    "failure_ci_given_R": [
+     0.329928712406015,
+     0.46358993773779444
+    ],
+    "smallest_count": 1665,
+    "smallest_rate_given_R": 0.5234203080792204,
+    "smallest_ci_given_R": [
+     0.4393621600874771,
+     0.6083977173139983
+    ],
+    "largest_rate_given_R": 0.4096196164728073,
+    "uniform_rate_given_R": 0.46734886310214085,
+    "price_zero_share_given_R": 0.6035837786859478,
+    "strict_price": {
+     "count": 1261,
+     "median": 0.0267525990458427,
+     "q25": 0.008899362352056166,
+     "q75": 0.06817350516772391,
+     "max": 0.2988430756875356,
+     "median_ci": [
+      0.021160486924921562,
+      0.032857256712715506
+     ]
+    },
+    "strict_all_pre_closure": 1261
+   },
+   "ED": {
+    "counts": {
+     "success": 966,
+     "tie": 2210,
+     "failure": 5,
+     "none": 1158
+    },
+    "failure_rate_all": 0.00115233924867481,
+    "failure_rate_given_R": 0.0015718327569946558,
+    "failure_ci_given_R": [
+     0.0,
+     0.003912215971922599
+    ],
+    "smallest_count": 2141,
+    "smallest_rate_given_R": 0.6730587865451116,
+    "smallest_ci_given_R": [
+     0.6167957240151628,
+     0.7196047730555726
+    ],
+    "largest_rate_given_R": 0.044954416850047155,
+    "uniform_rate_given_R": 0.3573169213664953,
+    "price_zero_share_given_R": 0.9984281672430053,
+    "strict_price": {
+     "count": 5,
+     "median": 0.1360760486667224,
+     "q25": 0.13272026294086484,
+     "q75": 0.2076593997709197,
+     "max": 0.5674066696786235,
+     "median_ci": [
+      0.1360760486667224,
+      0.35006346630974416
+     ]
+    }
+   },
+   "overlap_given_R": {
+    "agree_recover": {
+     "count": 1489,
+     "rate": 0.46809179503300846
+    },
+    "agree_lose": {
+     "count": 1262,
+     "rate": 0.3967305878654511
+    },
+    "agree_mixed": {
+     "count": 427,
+     "rate": 0.1342345174473436
+    },
+    "disjoint": {
+     "count": 3,
+     "rate": 0.0009430996541967935
+    }
+   }
+  },
+  "coast_geK": {
+   "N": 4339,
+   "with_R": 3042,
+   "lost_all_R_from_full": 139,
+   "ED_full_tie_rate": 0.9483752016593685,
+   "EM": {
+    "counts": {
+     "success": 2920,
+     "tie": 122,
+     "failure": 0,
+     "none": 1297
+    },
+    "failure_rate_all": 0.0,
+    "failure_rate_given_R": 0.0,
+    "failure_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "smallest_count": 0,
+    "smallest_rate_given_R": 0.0,
+    "smallest_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "largest_rate_given_R": 0.040105193951347796,
+    "uniform_rate_given_R": 0.032303064394593885,
+    "price_zero_share_given_R": 1.0,
+    "strict_price": {
+     "count": 0
+    },
+    "strict_all_pre_closure": 0
+   },
+   "ED": {
+    "counts": {
+     "success": 2784,
+     "tie": 258,
+     "failure": 0,
+     "none": 1297
+    },
+    "failure_rate_all": 0.0,
+    "failure_rate_given_R": 0.0,
+    "failure_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "smallest_count": 0,
+    "smallest_rate_given_R": 0.0,
+    "smallest_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "largest_rate_given_R": 0.08481262327416174,
+    "uniform_rate_given_R": 0.07331936367427273,
+    "price_zero_share_given_R": 1.0,
+    "strict_price": {
+     "count": 0
+    }
+   },
+   "overlap_given_R": {
+    "agree_recover": {
+     "count": 2911,
+     "rate": 0.9569362261669954
+    },
+    "agree_lose": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "agree_mixed": {
+     "count": 122,
+     "rate": 0.040105193951347796
+    },
+    "disjoint": {
+     "count": 9,
+     "rate": 0.0029585798816568047
+    }
+   }
+  },
+  "poly_full": {
+   "N": 4339,
+   "with_R": 3181,
+   "lost_all_R_from_full": 0,
+   "ED_full_tie_rate": 0.6872551279096566,
+   "EM": {
+    "counts": {
+     "success": 2234,
+     "tie": 361,
+     "failure": 586,
+     "none": 1158
+    },
+    "failure_rate_all": 0.13505415994468772,
+    "failure_rate_given_R": 0.18421879911977365,
+    "failure_ci_given_R": [
+     0.13080007014243233,
+     0.2485351451150702
+    ],
+    "smallest_count": 920,
+    "smallest_rate_given_R": 0.28921722728701665,
+    "smallest_ci_given_R": [
+     0.2039819271799254,
+     0.3888715614018937
+    ],
+    "largest_rate_given_R": 0.20968248978308707,
+    "uniform_rate_given_R": 0.22537343779238012,
+    "price_zero_share_given_R": 0.8157812008802263,
+    "strict_price": {
+     "count": 586,
+     "median": 0.02521550412598891,
+     "q25": 0.008671662000895851,
+     "q75": 0.06222258867110236,
+     "max": 0.30157080090664723,
+     "median_ci": [
+      0.0198128622527349,
+      0.030039416297622253
+     ]
+    },
+    "strict_all_pre_closure": 586
+   },
+   "ED": {
+    "counts": {
+     "success": 1641,
+     "tie": 1525,
+     "failure": 15,
+     "none": 1158
+    },
+    "failure_rate_all": 0.0034570177460244295,
+    "failure_rate_given_R": 0.004715498270983967,
+    "failure_ci_given_R": [
+     0.0016793745918440397,
+     0.008287395069342987
+    ],
+    "smallest_count": 1432,
+    "smallest_rate_given_R": 0.4501729016032694,
+    "smallest_ci_given_R": [
+     0.3494715943510526,
+     0.5566956873923101
+    ],
+    "largest_rate_given_R": 0.12386042125117887,
+    "uniform_rate_given_R": 0.13573028228260214,
+    "price_zero_share_given_R": 0.9952845017290161,
+    "strict_price": {
+     "count": 15,
+     "median": 0.04142522492251164,
+     "q25": 0.018705861977106497,
+     "q75": 0.05788880158043948,
+     "max": 0.24117253121825757,
+     "median_ci": [
+      0.017435090558508795,
+      0.050783836629481695
+     ]
+    }
+   },
+   "overlap_given_R": {
+    "agree_recover": {
+     "count": 2232,
+     "rate": 0.7016661427224143
+    },
+    "agree_lose": {
+     "count": 587,
+     "rate": 0.1845331656711726
+    },
+    "agree_mixed": {
+     "count": 359,
+     "rate": 0.11285759195221629
+    },
+    "disjoint": {
+     "count": 3,
+     "rate": 0.0009430996541967935
+    }
+   }
+  },
+  "poly_geK": {
+   "N": 4339,
+   "with_R": 3042,
+   "lost_all_R_from_full": 139,
+   "ED_full_tie_rate": 0.7457939617423369,
+   "EM": {
+    "counts": {
+     "success": 2916,
+     "tie": 126,
+     "failure": 0,
+     "none": 1297
+    },
+    "failure_rate_all": 0.0,
+    "failure_rate_given_R": 0.0,
+    "failure_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "smallest_count": 0,
+    "smallest_rate_given_R": 0.0,
+    "smallest_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "largest_rate_given_R": 0.04142011834319527,
+    "uniform_rate_given_R": 0.03415797232398821,
+    "price_zero_share_given_R": 1.0,
+    "strict_price": {
+     "count": 0
+    },
+    "strict_all_pre_closure": 0
+   },
+   "ED": {
+    "counts": {
+     "success": 2790,
+     "tie": 252,
+     "failure": 0,
+     "none": 1297
+    },
+    "failure_rate_all": 0.0,
+    "failure_rate_given_R": 0.0,
+    "failure_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "smallest_count": 0,
+    "smallest_rate_given_R": 0.0,
+    "smallest_ci_given_R": [
+     0.0,
+     0.0
+    ],
+    "largest_rate_given_R": 0.08284023668639054,
+    "uniform_rate_given_R": 0.07182589317627734,
+    "price_zero_share_given_R": 1.0,
+    "strict_price": {
+     "count": 0
+    }
+   },
+   "overlap_given_R": {
+    "agree_recover": {
+     "count": 2916,
+     "rate": 0.9585798816568047
+    },
+    "agree_lose": {
+     "count": 0,
+     "rate": 0.0
+    },
+    "agree_mixed": {
+     "count": 126,
+     "rate": 0.04142011834319527
+    },
+    "disjoint": {
+     "count": 0,
+     "rate": 0.0
+    }
+   }
+  }
+ },
+ "per_island": [
+  {
+   "island_id": 0,
+   "name": "New Guinea",
+   "recoverable_share_n20": 0.32,
+   "recoverable_share_n40": 0.68,
+   "recoverable_share_n80": 0.96,
+   "EM_fail_rate_valid": 0.4,
+   "K_recovers_given_R": 0.9795918367346939
+  },
+  {
+   "island_id": 1,
+   "name": "Borneo",
+   "recoverable_share_n20": 0.94,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.36,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 2,
+   "name": "Madagascar",
+   "recoverable_share_n20": 0.64,
+   "recoverable_share_n40": 0.96,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.174496644295302,
+   "K_recovers_given_R": 0.9846153846153847
+  },
+  {
+   "island_id": 3,
+   "name": "Sumatra",
+   "recoverable_share_n20": 0.24,
+   "recoverable_share_n40": 0.78,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.20134228187919462,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 4,
+   "name": "Honshu",
+   "recoverable_share_n20": 0.26,
+   "recoverable_share_n40": 0.46,
+   "recoverable_share_n80": 0.84,
+   "EM_fail_rate_valid": 0.34459459459459457,
+   "K_recovers_given_R": 0.9102564102564102
+  },
+  {
+   "island_id": 5,
+   "name": "Great Britain",
+   "recoverable_share_n20": 0.28,
+   "recoverable_share_n40": 0.5,
+   "recoverable_share_n80": 0.98,
+   "EM_fail_rate_valid": 0.19463087248322147,
+   "K_recovers_given_R": 0.9770114942528736
+  },
+  {
+   "island_id": 6,
+   "name": "Sulawesi",
+   "recoverable_share_n20": 0.3,
+   "recoverable_share_n40": 0.28,
+   "recoverable_share_n80": 0.72,
+   "EM_fail_rate_valid": 0.23333333333333334,
+   "K_recovers_given_R": 0.5692307692307692
+  },
+  {
+   "island_id": 7,
+   "name": "South Island",
+   "recoverable_share_n20": 0.38,
+   "recoverable_share_n40": 0.74,
+   "recoverable_share_n80": 0.96,
+   "EM_fail_rate_valid": 0.35333333333333333,
+   "K_recovers_given_R": 0.9807692307692307
+  },
+  {
+   "island_id": 8,
+   "name": "Java",
+   "recoverable_share_n20": 0.06,
+   "recoverable_share_n40": 0.5,
+   "recoverable_share_n80": 0.9,
+   "EM_fail_rate_valid": 0.2,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 9,
+   "name": "North Island",
+   "recoverable_share_n20": 0.62,
+   "recoverable_share_n40": 0.88,
+   "recoverable_share_n80": 0.98,
+   "EM_fail_rate_valid": 0.26,
+   "K_recovers_given_R": 0.9354838709677419
+  },
+  {
+   "island_id": 10,
+   "name": "Island Of Newfoundland",
+   "recoverable_share_n20": 0.6,
+   "recoverable_share_n40": 0.92,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.5066666666666667,
+   "K_recovers_given_R": 0.9206349206349206
+  },
+  {
+   "island_id": 11,
+   "name": "Cuba",
+   "recoverable_share_n20": 0.02,
+   "recoverable_share_n40": 0.06,
+   "recoverable_share_n80": 0.44,
+   "EM_fail_rate_valid": 0.04666666666666667,
+   "K_recovers_given_R": 0.6923076923076923
+  },
+  {
+   "island_id": 12,
+   "name": "Luzon",
+   "recoverable_share_n20": 0.48,
+   "recoverable_share_n40": 0.7,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.29333333333333333,
+   "K_recovers_given_R": 0.8623853211009175
+  },
+  {
+   "island_id": 13,
+   "name": "Mindanao",
+   "recoverable_share_n20": 0.9,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.5637583892617449,
+   "K_recovers_given_R": 0.9791666666666666
+  },
+  {
+   "island_id": 14,
+   "name": "Ireland",
+   "recoverable_share_n20": 0.8,
+   "recoverable_share_n40": 0.96,
+   "recoverable_share_n80": 0.98,
+   "EM_fail_rate_valid": 0.6066666666666667,
+   "K_recovers_given_R": 0.9927007299270073
+  },
+  {
+   "island_id": 15,
+   "name": "Hokkaid\u00f6",
+   "recoverable_share_n20": 0.86,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.3933333333333333,
+   "K_recovers_given_R": 0.986013986013986
+  },
+  {
+   "island_id": 16,
+   "name": "Sakhalin",
+   "recoverable_share_n20": 0.08,
+   "recoverable_share_n40": 0.14,
+   "recoverable_share_n80": 0.54,
+   "EM_fail_rate_valid": 0.15333333333333332,
+   "K_recovers_given_R": 0.7631578947368421
+  },
+  {
+   "island_id": 17,
+   "name": "Hispaniola",
+   "recoverable_share_n20": 0.6,
+   "recoverable_share_n40": 0.98,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.4429530201342282,
+   "K_recovers_given_R": 0.9612403100775194
+  },
+  {
+   "island_id": 18,
+   "name": "Sri Lanka",
+   "recoverable_share_n20": 0.92,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.16666666666666666,
+   "K_recovers_given_R": 0.9931506849315068
+  },
+  {
+   "island_id": 19,
+   "name": "Tasmania",
+   "recoverable_share_n20": 0.98,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.44666666666666666,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 20,
+   "name": "Tierra Del Fuego",
+   "recoverable_share_n20": 0.32,
+   "recoverable_share_n40": 0.7,
+   "recoverable_share_n80": 0.92,
+   "EM_fail_rate_valid": 0.21333333333333335,
+   "K_recovers_given_R": 0.7835051546391752
+  },
+  {
+   "island_id": 21,
+   "name": "Marajo",
+   "recoverable_share_n20": 0.9,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.24161073825503357,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 22,
+   "name": "Kyushu",
+   "recoverable_share_n20": 0.62,
+   "recoverable_share_n40": 0.98,
+   "recoverable_share_n80": 0.98,
+   "EM_fail_rate_valid": 0.5704697986577181,
+   "K_recovers_given_R": 0.9612403100775194
+  },
+  {
+   "island_id": 23,
+   "name": "New Britain",
+   "recoverable_share_n20": 0.1,
+   "recoverable_share_n40": 0.42,
+   "recoverable_share_n80": 0.96,
+   "EM_fail_rate_valid": 0.21476510067114093,
+   "K_recovers_given_R": 0.9864864864864865
+  },
+  {
+   "island_id": 24,
+   "name": "Taiwan",
+   "recoverable_share_n20": 0.74,
+   "recoverable_share_n40": 0.98,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.12080536912751678,
+   "K_recovers_given_R": 0.9926470588235294
+  },
+  {
+   "island_id": 25,
+   "name": "Hainan",
+   "recoverable_share_n20": 0.94,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.14666666666666667,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 26,
+   "name": "Vancouver Island",
+   "recoverable_share_n20": 0.08,
+   "recoverable_share_n40": 0.34,
+   "recoverable_share_n80": 0.9,
+   "EM_fail_rate_valid": 0.2866666666666667,
+   "K_recovers_given_R": 0.9090909090909091
+  },
+  {
+   "island_id": 27,
+   "name": "Timor",
+   "recoverable_share_n20": 0.14,
+   "recoverable_share_n40": 0.64,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.16666666666666666,
+   "K_recovers_given_R": 1.0
+  },
+  {
+   "island_id": 28,
+   "name": "Sicily",
+   "recoverable_share_n20": 0.88,
+   "recoverable_share_n40": 1.0,
+   "recoverable_share_n80": 1.0,
+   "EM_fail_rate_valid": 0.12666666666666668,
+   "K_recovers_given_R": 1.0
+  }
+ ],
+ "elapsed_seconds": 433.78
+}
